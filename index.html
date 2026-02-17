@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Productivity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="app-title">FocusFlow</h1>
+        
+        <div class="modes">
+            <button class="mode-btn active" data-mode="focus">Focus</button>
+            <button class="mode-btn" data-mode="short">Short Break</button>
+            <button class="mode-btn" data-mode="long">Long Break</button>
+        </div>
+
+        <div class="timer-container">
+            <svg class="timer-ring" width="260" height="260">
+                <circle class="ring-circle-bg" stroke="#2d3436" stroke-width="10" cx="130" cy="130" r="110" fill="transparent"></circle>
+                <circle id="progress-ring" class="ring-circle" stroke="#00b894" stroke-width="10" cx="130" cy="130" r="110" fill="transparent"></circle>
+            </svg>
+            
+            <div class="time-display">
+                <h2 id="timer">25:00</h2>
+                <p id="status-text">Time to focus!</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn"><i class="fas fa-play"></i> Start</button>
+            <button id="pause-btn"><i class="fas fa-pause"></i> Pause</button>
+            <button id="reset-btn"><i class="fas fa-redo"></i> Reset</button>
+        </div>
+    </div>
+
+    <audio id="alarm-sound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

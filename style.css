@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+    background-color: #1e272e;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    background: #2d3436;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 400px;
+}
+
+.app-title { margin-bottom: 20px; font-weight: 600; color: #00b894; }
+
+/* Mode Buttons */
+.modes { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; }
+
+.mode-btn {
+    background: transparent;
+    border: 1px solid #636e72;
+    color: #b2bec3;
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mode-btn.active, .mode-btn:hover {
+    background: #00b894;
+    border-color: #00b894;
+    color: #fff;
+}
+
+/* Timer Circle */
+.timer-container { position: relative; width: 260px; height: 260px; margin: 0 auto 30px; }
+
+.timer-ring { transform: rotate(-90deg); }
+
+.ring-circle {
+    stroke-dasharray: 691; /* Circumference = 2 * PI * r (110) ≈ 691 */
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 0.5s linear, stroke 0.3s;
+}
+
+.time-display {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#timer { font-size: 3.5rem; font-weight: 600; }
+#status-text { color: #b2bec3; font-size: 0.9rem; }
+
+/* Control Buttons */
+.controls button {
+    font-size: 1.1rem; padding: 10px 25px; margin: 0 5px;
+    border: none; border-radius: 5px; cursor: pointer; transition: 0.2s;
+}
+
+#start-btn { background: #00b894; color: white; }
+#start-btn:hover { background: #00a383; }
+
+#pause-btn { background: #e17055; color: white; display: none; }
+#pause-btn:hover { background: #d66448; }
+
+#reset-btn { background: #636e72; color: white; }
+#reset-btn:hover { background: #566063; }
